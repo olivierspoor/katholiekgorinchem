@@ -635,7 +635,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="schedule-row gold" data-date="2027-01-03">
         <div>Zondag 3 januari <span class='desktop-break'></span>11:00</div>
         <div data-label="Bijzonderheden">Openbaring des Heren</div>
-        <div data-label="Lectoren"></div>
+        <div data-label="Lectoren">H. Klaver</div>
         <div data-label="Misdienaars">Yfke, <br>Asaira, <br>Melanie en <br>Marcos</div>
         <div data-label="Kosters"></div>
         <div data-label="Liturgische kleur" class="mobile-label">Wit</div>
@@ -646,7 +646,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="schedule-row gold" data-date="2027-01-10">
         <div>Zondag 10 januari <span class='desktop-break'></span>11:00</div>
         <div data-label="Bijzonderheden">Doop van de Heer</div>
-        <div data-label="Lectoren"></div>
+        <div data-label="Lectoren">A. Bakker</div>
         <div data-label="Misdienaars">Yfke, <br>Adriana, <br>Niels en <br>Savyo</div>
         <div data-label="Kosters"></div>
         <div data-label="Liturgische kleur" class="mobile-label">Wit</div>
@@ -657,7 +657,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="schedule-row green" data-date="2027-01-17">
         <div>Zondag 17 januari <span class='desktop-break'></span>11:00</div>
         <div data-label="Bijzonderheden">Eucharistieviering</div>
-        <div data-label="Lectoren"></div>
+        <div data-label="Lectoren">V. Osterhaus</div>
         <div data-label="Misdienaars">Arthur, <br>Adriana, <br>Melanie en <br>Marcos</div>
         <div data-label="Kosters"></div>
         <div data-label="Liturgische kleur" class="mobile-label">Groen</div>
@@ -668,7 +668,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="schedule-row green" data-date="2027-01-24">
         <div>Zondag 24 januari <span class='desktop-break'></span>11:00</div>
         <div data-label="Bijzonderheden">Eucharistieviering</div>
-        <div data-label="Lectoren"></div>
+        <div data-label="Lectoren">L. Ekelmans</div>
         <div data-label="Misdienaars">Yfke, <br>Asaira, <br>Niels en <br>Savyo</div>
         <div data-label="Kosters"></div>
         <div data-label="Liturgische kleur" class="mobile-label">Groen</div>
@@ -679,7 +679,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="schedule-row green" data-date="2027-01-31">
         <div>Zondag 31 januari <span class='desktop-break'></span>11:00</div>
         <div data-label="Bijzonderheden">Eucharistieviering</div>
-        <div data-label="Lectoren"></div>
+        <div data-label="Lectoren">H. Gruiters</div>
         <div data-label="Misdienaars">Arthur, <br>Adriana, <br>Melanie en <br>Marcos</div>
         <div data-label="Kosters"></div>
         <div data-label="Liturgische kleur" class="mobile-label">Groen</div>
@@ -708,7 +708,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="schedule-row green" data-date="2027-02-07">
         <div>Zondag 7 februari <span class='desktop-break'></span>11:00</div>
         <div data-label="Bijzonderheden">Eucharistieviering</div>
-        <div data-label="Lectoren"></div>
+        <div data-label="Lectoren">V. Osterhaus</div>
         <div data-label="Misdienaars"></div>
         <div data-label="Kosters"></div>
         <div data-label="Liturgische kleur" class="mobile-label">Groen</div>
@@ -719,7 +719,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="schedule-row purple" data-date="2027-02-10">
         <div>Woensdag 10 februari <span class='desktop-break'></span>19:00</div>
         <div data-label="Bijzonderheden">Aswoensdag</div>
-        <div data-label="Lectoren"></div>
+        <div data-label="Lectoren">H. Klaver</div>
         <div data-label="Misdienaars"></div>
         <div data-label="Kosters"></div>
         <div data-label="Liturgische kleur" class="mobile-label">Paars</div>
@@ -730,7 +730,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="schedule-row purple" data-date="2027-02-14">
         <div>Zondag 14 februari <span class='desktop-break'></span>11:00</div>
         <div data-label="Bijzonderheden">Eerste zondag <br>van de veertigdagentijd</div>
-        <div data-label="Lectoren"></div>
+        <div data-label="Lectoren">H. Gruiters</div>
         <div data-label="Misdienaars"></div>
         <div data-label="Kosters"></div>
         <div data-label="Liturgische kleur" class="mobile-label">Paars</div>
@@ -741,7 +741,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="schedule-row purple" data-date="2027-02-21">
         <div>Zondag 21 februari <span class='desktop-break'></span>11:00</div>
         <div data-label="Bijzonderheden">Tweede zondag <br>van de veertigdagentijd</div>
-        <div data-label="Lectoren"></div>
+        <div data-label="Lectoren">L. Ekelmans</div>
         <div data-label="Misdienaars"></div>
         <div data-label="Kosters"></div>
         <div data-label="Liturgische kleur" class="mobile-label">Paars</div>
@@ -752,7 +752,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="schedule-row purple" data-date="2027-02-28">
         <div>Zondag 28 februari <span class='desktop-break'></span>11:00</div>
         <div data-label="Bijzonderheden">Derde zondag <br>van de veertigdagentijd</div>
-        <div data-label="Lectoren"></div>
+        <div data-label="Lectoren">A. Bakker</div>
         <div data-label="Misdienaars"></div>
         <div data-label="Kosters"></div>
         <div data-label="Liturgische kleur" class="mobile-label">Paars</div>
