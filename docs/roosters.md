@@ -596,7 +596,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="schedule-row gold" data-date="2026-12-25">
         <div>Vrijdag 25 december <span class='desktop-break'></span>11:00</div>
     	  <div data-label="Bijzonderheden">Kerstmis<br>o.l.v. Bisschop Van den Hende</div>
-        <div data-label="Lectoren">K. Orfaly</div>
+        <div data-label="Lectoren">K. Orfaly en <br>V. Osterhaus</div>
         <div data-label="Misdienaars">Yfke, <br>Asaira, <br>Melanie en <br>Marcos</div>
         <div data-label="Kosters">E. van Es</div>       
         <div data-label="Liturgische kleur" class="mobile-label">Wit</div>
