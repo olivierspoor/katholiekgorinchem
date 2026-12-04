@@ -11,7 +11,7 @@ hide:
   - toc
 ---
 
-# Samen eten. Samen ontdekken. Doe mee met de Alpha-cursus!
+# Samen eten en samen ontdekken. Doe mee met de Alpha-cursus!
 
 Heb je wel eens vragen over het geloof? Ben je benieuwd wat geloven voor jou kan betekenen? Of wil je gewoon eens op een ontspannen manier met anderen in gesprek gaan? Dan is de Alpha-cursus iets voor jou.
 
