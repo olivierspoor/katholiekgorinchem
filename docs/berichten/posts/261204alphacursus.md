@@ -6,7 +6,7 @@ slug: alpha-cursus
 categories:
   - Overige
 authors:
-  - kerstmarktteam
+  - Annemieke
 hide:
   - toc
 ---
@@ -27,4 +27,4 @@ Wil je erbij zijn? Meld je aan bij Annemieke Bakker. Zij vertelt je graag meer o
 
 We hopen je te ontmoeten! 
 
-![Alpha cursus Katholieke kerk Gorinchem](https://katholiekgorinchem.nl/assets/berichten/alpha.jpg){ style="width:auto; max-height:250px;" }
+<img src="https://katholiekgorinchem.nl/assets/berichten/alpha.jpg" alt="Alpha cursus Katholieke kerk Gorinchem" class="zoomable" style="width:auto; max-height:250px;">

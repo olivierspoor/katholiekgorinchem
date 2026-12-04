@@ -355,3 +355,170 @@ function getTodayColor() {
 // Set colors automatically
 const todayColor = getTodayColor();
 if (todayColor) setLiturgicalColors(todayColor);
+
+
+
+/*
+ * Lightbox
+ * Only images with class "zoomable" (or inside an element with class
+ * "zoomable") open full size. Everything else stays a normal image.
+ *
+ * Inside the lightbox: click the image to zoom to its real pixel size,
+ * click again to zoom back out. When zoomed you can drag (mouse) or
+ * swipe (touch) to move around. Click outside the image, press the
+ * x or press Escape to close.
+ */
+(function () {
+  'use strict';
+
+  var SELECTOR = 'img.zoomable, .zoomable img';
+  var overlay, bigImg, caption, closeBtn, lastFocused;
+
+  // drag state
+  var pressed = false, dragged = false;
+  var startX = 0, startY = 0, startLeft = 0, startTop = 0;
+
+  function build() {
+    if (overlay) return;
+
+    overlay = document.createElement('div');
+    overlay.className = 'lightbox';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-label', 'Afbeelding vergroot');
+
+    closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'lightbox__close';
+    closeBtn.setAttribute('aria-label', 'Sluiten');
+    closeBtn.innerHTML = '&times;';
+
+    bigImg = document.createElement('img');
+    bigImg.className = 'lightbox__img';
+    bigImg.alt = '';
+    bigImg.draggable = false;
+
+    caption = document.createElement('div');
+    caption.className = 'lightbox__caption';
+
+    overlay.appendChild(closeBtn);
+    overlay.appendChild(bigImg);
+    overlay.appendChild(caption);
+    document.body.appendChild(overlay);
+
+    // Click on the image toggles zoom; anywhere else closes
+    overlay.addEventListener('click', function (e) {
+      if (e.target === bigImg) {
+        if (dragged) { dragged = false; return; } // end of a drag, not a click
+        toggleZoom(e);
+      } else {
+        close();
+      }
+    });
+
+    // Drag to pan (mouse only; touch scrolls natively)
+    bigImg.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || !isZoomed()) return;
+      pressed = true;
+      dragged = false;
+      startX = e.clientX;
+      startY = e.clientY;
+      startLeft = overlay.scrollLeft;
+      startTop = overlay.scrollTop;
+      e.preventDefault();
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (!pressed) return;
+      var dx = e.clientX - startX;
+      var dy = e.clientY - startY;
+      if (Math.abs(dx) > 5 || Math.abs(dy) > 5) dragged = true;
+      overlay.scrollLeft = startLeft - dx;
+      overlay.scrollTop = startTop - dy;
+    });
+    window.addEventListener('pointerup', function () {
+      pressed = false;
+    });
+  }
+
+  function isZoomed() {
+    return overlay && overlay.classList.contains('is-zoomed');
+  }
+
+  function toggleZoom(e) {
+    if (isZoomed()) {
+      overlay.classList.remove('is-zoomed');
+      overlay.scrollLeft = 0;
+      overlay.scrollTop = 0;
+      return;
+    }
+
+    // Remember where on the image was clicked, so we zoom into that spot
+    var r = bigImg.getBoundingClientRect();
+    var fx = (e.clientX - r.left) / r.width;
+    var fy = (e.clientY - r.top) / r.height;
+
+    overlay.classList.add('is-zoomed');
+
+    overlay.scrollLeft = bigImg.offsetLeft + fx * bigImg.offsetWidth - overlay.clientWidth / 2;
+    overlay.scrollTop = bigImg.offsetTop + fy * bigImg.offsetHeight - overlay.clientHeight / 2;
+  }
+
+  function open(img) {
+    build();
+    lastFocused = document.activeElement;
+
+    overlay.classList.remove('is-zoomed');
+    overlay.scrollLeft = 0;
+    overlay.scrollTop = 0;
+
+    // Optional: <img data-full="groot.jpg"> to show a higher resolution version
+    bigImg.src = img.getAttribute('data-full') || img.currentSrc || img.src;
+    bigImg.alt = img.alt || '';
+    caption.textContent = img.alt || '';
+
+    document.documentElement.classList.add('lightbox-open');
+    overlay.classList.add('is-open');
+    closeBtn.focus();
+  }
+
+  function close() {
+    if (!overlay || !overlay.classList.contains('is-open')) return;
+    overlay.classList.remove('is-open', 'is-zoomed');
+    document.documentElement.classList.remove('lightbox-open');
+    if (lastFocused && lastFocused.focus) lastFocused.focus();
+  }
+
+  // Event delegation: works for images added later and with instant navigation
+  document.addEventListener('click', function (e) {
+    var img = e.target;
+    if (!img || img.tagName !== 'IMG' || !img.matches(SELECTOR)) return;
+    e.preventDefault(); // in case the image is wrapped in a link
+    open(img);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      close();
+    } else if (e.key === 'Enter' && e.target.matches && e.target.matches(SELECTOR)) {
+      e.preventDefault();
+      open(e.target);
+    }
+  });
+
+  // Make zoomable images reachable with the keyboard
+  function init() {
+    close();
+    document.querySelectorAll(SELECTOR).forEach(function (img) {
+      if (!img.hasAttribute('tabindex')) img.setAttribute('tabindex', '0');
+      img.setAttribute('role', 'button');
+    });
+  }
+
+  // Material for MkDocs exposes document$ (fires on every page load,
+  // including instant navigation); fall back to DOMContentLoaded otherwise.
+  if (window.document$ && typeof window.document$.subscribe === 'function') {
+    window.document$.subscribe(init);
+  } else {
+    document.addEventListener('DOMContentLoaded', init);
+  }
+})();

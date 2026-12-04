@@ -42,6 +42,13 @@ authors:
     # slug: url
     # url: url  
 
+  Annemieke:
+    name: Annemieke
+    description: Parochielid
+    avatar: /assets/authors/annemieke.png
+    # slug: url
+    # url: url 
+
   Gerlinde:
     name: Gerlinde
     description: Parochielid

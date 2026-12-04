@@ -964,3 +964,112 @@ li.md-meta__item{
 .md-post__meta.md-nav__list .md-nav__item.md-nav__english {
   display: none;
 }
+
+
+/* 11. Lightbox
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+/* Lightbox: only images with class "zoomable" are affected */
+
+/* Lightbox: only images with class "zoomable" are affected */
+
+img.zoomable,
+.zoomable img {
+  cursor: zoom-in;
+}
+
+html.lightbox-open {
+  overflow: hidden;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000; /* above the Material header and drawers */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.9);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.lightbox__img {
+  max-width: 100%;
+  max-height: calc(100vh - 6rem);
+  max-height: calc(100dvh - 6rem);
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+  margin: auto; /* keeps it centred, and scrollable from the top-left when zoomed */
+  cursor: zoom-in;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+/* Second level: show the image at its real pixel size and let the
+   overlay scroll (mouse drag, scrollbars or touch swipe) */
+.lightbox.is-zoomed {
+  overflow: auto;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0;
+}
+
+.lightbox.is-zoomed .lightbox__img {
+  max-width: none;
+  max-height: none;
+  flex-shrink: 0;
+  border-radius: 0;
+  cursor: zoom-out;
+}
+
+.lightbox.is-zoomed .lightbox__caption {
+  display: none;
+}
+
+.lightbox__caption {
+  max-width: 40rem;
+  margin-top: 0.75rem;
+  color: #fff;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.lightbox__caption:empty {
+  display: none;
+}
+
+.lightbox__close {
+  position: fixed;
+  z-index: 1;
+  top: 0.5rem;
+  right: 0.75rem;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.5);
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  color: #fff;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lightbox__close:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lightbox {
+    transition: none;
+  }
+}
