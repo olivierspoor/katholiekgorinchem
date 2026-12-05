@@ -181,6 +181,25 @@ hide:
     </div>
   </section>
 
+  <section id="alphaCursus" class="agenda-section">
+    <h2><i class="fa-solid fa-book-bible"></i> Alpha cursus</h2>
+
+    <div class="event-list">
+
+    <div class="event-item" style="background-color: #fffef2; border-left: 4px solid #dcc600;">
+      <div class="date">
+        <div class="day">6</div>
+        <div class="month">jan</div>
+      </div>
+      <div class="details">
+        <div class="title">start Alpha Cursus</div>
+          <div class="meta">Wekelijks op woensdag • 18:00 • <span class='mobile-break'></span>6 januari t/m 17 maart</div>
+      </div>
+    </div>
+
+    </div>
+  </section>
+
   <section class="agenda-section">
     <h2><i class="fa-solid fa-hands-praying"></i> Rozenkransgebedsgroep</h2>
 
@@ -201,6 +220,17 @@ hide:
       <div class="date">
         <div class="day">5</div>
         <div class="month">dec</div>
+      </div>
+      <div class="details">
+        <div class="title">Rozenkransgebedsgroep</div>
+        <div class="meta">Zaterdag • 10:00</div>
+      </div>
+    </div> 
+
+    <div class="event-item" style="background-color: #fffef2; border-left: 4px solid #dcc600;">
+      <div class="date">
+        <div class="day">9</div>
+        <div class="month">jan</div>
       </div>
       <div class="details">
         <div class="title">Rozenkransgebedsgroep</div>
