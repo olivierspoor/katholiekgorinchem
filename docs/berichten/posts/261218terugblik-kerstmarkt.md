@@ -19,7 +19,7 @@ nog terugzien.
 
 Wij hoefden ons niet te vervelen. Er is  genaaid, gehaakt, gebreid, geborduurd en geknutseld, gesorteerd en gecombineerd en bedacht hoe de spullen op de markt het best tot hun recht komen. Een week later hebben we alles uitgesorteerd, opgeborgen voor later en een klein assortiment in de boekenkast uitgestald.
 
-Ook hebben we voor een volgende kerstmarkt alvast een voorraa aangelegd voor het maken van kerststukjes bij een volgende kerstmarkt. Spullen waarvan we veel hadden, maar waar weinig belangstelling voor was, hebben we geschonken aan de kringloopwinkel in de Twijnderstraat. Zij waren daar erg blij mee, want ze wilden hun ruimte voor het kerstfeest versieren. Met onze spullen konden ze daar meteen mee aan de slag!
+Ook hebben we alvast een voorraad aangelegd voor het maken van kerststukjes bij een volgende kerstmarkt. Spullen waarvan we veel hadden, maar waar weinig belangstelling voor was, hebben we geschonken aan de kringloopwinkel in de Twijnderstraat. Zij waren daar erg blij mee, want ze wilden hun ruimte voor het kerstfeest versieren. Met onze spullen konden ze daar meteen mee aan de slag!
 
 De kerstmarkt zelf was **druk en reuzegezellig**. Wie nog een plekje wilde vinden voor een kopje koffie, moest er snel bij zijn. Het was zelfs een beetje dringen voor de tafels om goed te kunnen kijken wat er allemaal te vinden was.
 
