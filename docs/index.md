@@ -34,7 +34,7 @@ hide:
     <strong>Donderdag 24 december:</strong><span class="mobile-label"></span>Kerstavond om 22:00 o.l.v. Pastor Lam<br><span class="mobile-label"></span>
     <strong>Vrijdag 25 december:</strong><span class="mobile-label"></span>1e Kerstdag om 11:00 o.l.v. Bisschop Van den Hende<br><span class="mobile-label"></span>
     <strong>Donderdag 31 december:</strong><span class="mobile-label"></span>Oudjaarsdag om 10:00<br><span class="mobile-label"></span>
-    <strong>Vrijdag 1 januari:</strong><span class="mobile-label"></span>geen dagmis
+    <strong>Vrijdag 1 januari:</strong><span class="mobile-label"></span>Nieuwjaarsdag om 11:00 o.l.v. Bisschop Van den Hende<br><span class="mobile-label"></span>
   </div>
 </div>
 
