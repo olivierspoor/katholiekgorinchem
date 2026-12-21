@@ -50,17 +50,6 @@ hide:
     <h2><i class="fa-solid fa-cross"></i> Feesten en gedachtenissen</h2>
 
     <div class="event-list">
-   
-      <div class="event-item" style="background-color: #f7f3ff; border-left: 4px solid #5A2A82;">
-        <div class="date">
-          <div class="day">29</div>
-          <div class="month">nov</div>
-        </div>
-        <div class="details">
-          <div class="title">Eerste zondag van de advent • Aansluitend kerstmarkt</div>
-          <div class="meta">zondag • 11:00</div>
-        </div>
-      </div>
 
       <div class="event-item" style="background-color: #fffef2; border-left: 4px solid #dcc600;">
         <div class="date">
@@ -92,6 +81,17 @@ hide:
         <div class="details">
           <div class="title">Oudjaarsdag</div>
           <div class="meta">donderdag • 10:00</div>
+        </div>
+      </div>
+
+      <div class="event-item" style="background-color: #fffef2; border-left: 4px solid #dcc600;">
+        <div class="date">
+          <div class="day">1</div>
+          <div class="month">jan</div>
+        </div>
+        <div class="details">
+          <div class="title">Nieuwjaarsdag o.l.v. bisschop Van den Hende</div>
+          <div class="meta">vrijdag • 11:00</div>
         </div>
       </div>
 
@@ -145,6 +145,28 @@ hide:
         <div class="details">
           <div class="title">Bijbelcursus</div>
           <div class="meta">Maandag • 19:30 • <span class='mobile-break'></span>mw. Van den Akker-Savelsbergh</div>
+        </div>
+    </div>
+
+    <div class="event-item" style="background-color: #eaf2eb; border-left: 4px solid #2e7d32;">
+        <div class="date">
+        <div class="day">11</div>
+        <div class="month">jan</div>
+        </div>
+        <div class="details">
+          <div class="title">Bijbelcursus</div>
+          <div class="meta">Maandag • 19:30 • <span class='mobile-break'></span>mw. Van den Akker-Savelsbergh</div>
+        </div>
+    </div>
+
+    <div class="event-item" style="background-color: #eaf2eb; border-left: 4px solid #2e7d32;">
+        <div class="date">
+          <div class="day">18</div>
+          <div class="month">jan</div>
+        </div>
+        <div class="details">
+          <div class="title">Docat</div>
+          <div class="meta">Maandag • 19:30 • <span class='mobile-break'></span>pastoor Meijer</div>
         </div>
     </div>
 
