@@ -632,7 +632,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       <div class="schedule-row rose" data-date="2027-03-07">
         <div>Zondag 7 maart <span class='desktop-break'></span>11:00</div>
-        <div data-label="Bijzonderheden">Eucharistieviering</div>
+        <div data-label="Bijzonderheden">Vierde zondag <br>van de veertigdagentijd</div>
         <div data-label="Lectoren"></div>
         <div data-label="Misdienaars"></div>
         <div data-label="Kosters">J. van Oord</div>
@@ -643,7 +643,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       <div class="schedule-row purple" data-date="2027-03-14">
         <div>Zondag 14 maart <span class='desktop-break'></span>11:00</div>
-        <div data-label="Bijzonderheden">Eucharistieviering</div>
+        <div data-label="Bijzonderheden">Vijfde zondag <br>van de veertigdagentijd</div>
         <div data-label="Lectoren"></div>
         <div data-label="Misdienaars"></div>
         <div data-label="Kosters">I. Scarpa</div>
@@ -1249,7 +1249,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       <div class="schedule-row purple" data-date="2027-11-28">
         <div>Zondag 28 november <span class='desktop-break'></span>11:00</div>
-        <div data-label="Bijzonderheden">Eucharistieviering</div>
+        <div data-label="Bijzonderheden">Eerste zondag <br>van de advent</div>
         <div data-label="Lectoren"></div>
         <div data-label="Misdienaars"></div>
         <div data-label="Kosters">A. v d Diepstraten</div>
@@ -1278,7 +1278,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       <div class="schedule-row purple" data-date="2027-12-05">
         <div>Zondag 5 december <span class='desktop-break'></span>11:00</div>
-        <div data-label="Bijzonderheden">Eucharistieviering</div>
+        <div data-label="Bijzonderheden">Tweede zondag <br>van de advent</div>
         <div data-label="Lectoren"></div>
         <div data-label="Misdienaars"></div>
         <div data-label="Kosters">I. Scarpa</div>
@@ -1289,7 +1289,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       <div class="schedule-row rose" data-date="2027-12-12">
         <div>Zondag 12 december <span class='desktop-break'></span>11:00</div>
-        <div data-label="Bijzonderheden">Eucharistieviering</div>
+        <div data-label="Bijzonderheden">Derde zondag <br>van de advent</div>
         <div data-label="Lectoren"></div>
         <div data-label="Misdienaars"></div>
         <div data-label="Kosters">K. Wirken</div>
@@ -1300,7 +1300,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       <div class="schedule-row purple" data-date="2027-12-19">
         <div>Zondag 19 december <span class='desktop-break'></span>11:00</div>
-        <div data-label="Bijzonderheden">Eucharistieviering</div>
+        <div data-label="Bijzonderheden">Vierde zondag <br>van de advent</div>
         <div data-label="Lectoren"></div>
         <div data-label="Misdienaars"></div>
         <div data-label="Kosters">E. van Es</div>
