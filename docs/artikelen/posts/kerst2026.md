@@ -10,7 +10,7 @@ hide:
   - toc
 ---
 
-# Christs is geboren
+# Christus is geboren
 
 Heel de wereld moest ingeschreven worden, horen we in het kerstverhaal. Zo trokken Jozef en Maria naar hun vaderstad.
 
