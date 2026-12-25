@@ -52,6 +52,7 @@ document.addEventListener('DOMContentLoaded', function() {
             '2026-11-29': { text: "Eerstvolgende mis: Eerste zondag van de advent om 11:00<span class='mobile-break'></span> met aansluitend kerstmarkt", hour: 12 },
             '2026-12-24': { text: "Kerstavond om 22:00 <span class='mobile-break'></span>o.l.v. Pastor Lam & <span class='mobile-break'></span>1e Kerstdag om 11:00 <span class='mobile-break'></span>o.l.v. bisschop Van den Hende", hour: 23 },
             '2026-12-25': { text: "1e Kerstdag: om 11:00 <span class='mobile-break'></span>o.l.v. Bisschop Van den Hende", hour: 12 },
+            '2026-12-30': { text: "Eerstvolgende mis: <span class='mobile-break'></span>woensdag 30 december om 10:00 <span class='mobile-break'></span>na afloop olieebollen", hour: 11 },
             '2026-12-31': { text: "Eerstvolgende mis: Oudjaarsdag <span class='mobile-break'></span>donderdag 31 december om 10:00 <span class='mobile-break'></span>Vrijdag 1 januari om 11:00 o.l.v. bisschop Van den Hende", hour: 11 },
             '2027-01-01': { text: "Eerstvolgende mis: Nieuwjaarsdag <span class='mobile-break'></span>vrijdag 1 januari om 11:00  <span class='mobile-break'></span>o.l.v. bisschop Van den Hende", hour: 12 },
         };

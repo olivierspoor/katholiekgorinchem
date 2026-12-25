@@ -31,7 +31,6 @@ hide:
     Woensdag 10:00 |<span class="mobile-label"></span>
     Vrijdag 10:00 
     <br><span class="mobile-label"></span>
-    <strong>Vrijdag 25 december:</strong><span class="mobile-label"></span>1e Kerstdag om 11:00 o.l.v. Bisschop Van den Hende<br><span class="mobile-label"></span>
     <strong>Donderdag 31 december:</strong><span class="mobile-label"></span>Oudjaarsdag om 10:00 o.l.v. Pastoor Meijer<br><span class="mobile-label"></span>
     <strong>Vrijdag 1 januari:</strong><span class="mobile-label"></span>Nieuwjaarsdag om 11:00 o.l.v. Bisschop Van den Hende<br><span class="mobile-label"></span>
   </div>
